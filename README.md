@@ -10,7 +10,7 @@ An admin manages reports and approves or rejects claims.
 - Two library files in the `lib` folder:
   - [sqlite-jdbc-3.46.0.0.jar](https://repo1.maven.org/maven2/org/xerial/sqlite-jdbc/3.46.0.0/sqlite-jdbc-3.46.0.0.jar) (Apache 2.0 licence)
   - [slf4j-api-1.7.36.jar](https://repo1.maven.org/maven2/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar) (MIT licence)
-    installed Within /Lib
+
 ## Run
 
 Open this folder in your IDE, add both jar files to the project libraries,
