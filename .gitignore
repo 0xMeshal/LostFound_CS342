@@ -1,0 +1,20 @@
+# Local database: holds names, phone numbers and password hashes
+*.db
+
+# Compiled files
+out/
+bin/
+build/
+dist/
+*.class
+
+# Personal IDE settings
+.idea/
+*.iml
+.vscode/
+nbproject/private/
+.classpath
+.project
+.settings/
+
+*.zip
